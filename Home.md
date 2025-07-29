@@ -77,6 +77,7 @@
 | **id** | INTEGER | 🔑 PK, not null, unique, autoincrement |  | |
 | **message** | TEXT | not null |  | |
 | **createdAt** | TIMESTAMP | not null |  | |
+| **updatedAt** | TIMESTAMP | not null |  | |
 | **userId** | INTEGER | not null | fk_Messages_userId_Users | | 
 
 
@@ -194,6 +195,7 @@ erDiagram
         INTEGER id PK
         TEXT message
         TIMESTAMP createdAt
+        TIMESTAMP updatedAt
         INTEGER userId FK
     }
     Agencies {
